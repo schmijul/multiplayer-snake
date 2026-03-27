@@ -1,0 +1,21 @@
+{
+  "name": "multiplayer-snake",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer snake game with Node.js + ws + Canvas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "snake",
+    "multiplayer",
+    "websocket",
+    "canvas",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

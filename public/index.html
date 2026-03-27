@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realtime Multiplayer Snake</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="game-wrap">
+      <canvas id="game" width="1000" height="750"></canvas>
+      <div class="overlay" id="overlay">Connecting...</div>
+    </section>
+    <aside class="sidebar">
+      <h1>Multiplayer Snake</h1>
+      <p class="hint">Move with Arrow keys or WASD. Press <code>R</code> to respawn when dead.</p>
+
+      <label for="nameInput">Name</label>
+      <div class="row">
+        <input id="nameInput" maxlength="16" placeholder="Enter nickname" />
+        <button id="nameBtn">Set</button>
+      </div>
+
+      <div class="stats" id="stats"></div>
+      <div class="events" id="events"></div>
+    </aside>
+  </main>
+
+  <script src="/client.js"></script>
+</body>
+</html>
